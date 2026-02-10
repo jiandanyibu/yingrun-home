@@ -1,0 +1,50 @@
+{
+  "site": {
+    "name": "楹润全屋定制工厂",
+    "tagline": "专注淄博改善型住宅全屋定制",
+    "description": "淄博本地全屋定制工厂，服务绿城、万科等高端小区。透明投影报价，无隐藏增项。10000㎡自有工厂欢迎参观，预约免费量尺出效果图",
+    "url": "https://your-domain.com",
+    "locale": "zh-CN"
+  },
+  "contact": {
+    "phone": "189-5335-2255",
+    "wechat": "your-wechat-id",
+    "address": "淄博市xx区xx路xx号",
+    "factoryAddress": "淄博市xx工业区xx路xx号",
+    "email": "contact@your-domain.com"
+  },
+  "factory": {
+    "area": 10000,
+    "productionLines": 2,
+    "openDays": ["周六"],
+    "visitable": true,
+    "equipment": [
+      {
+        "name": "德国豪迈激光封边机",
+        "description": "激光封边技术，无缝贴合，防水防潮"
+      },
+      {
+        "name": "德国豪迈数控加工中心",
+        "description": "精准开料，误差小于0.1mm"
+      }
+    ]
+  },
+  "service": {
+    "coverage": "淄博周边200公里",
+    "responseTime": "24小时内回电",
+    "measureTime": "48小时内上门量尺",
+    "warranty": "终身质保，终身维护"
+  },
+  "navigation": [
+    { "label": "案例作品", "href": "#cases" },
+    { "label": "透明报价", "href": "#pricing" },
+    { "label": "避坑指南", "href": "#guides" },
+    { "label": "预约量尺", "href": "#booking" }
+  ],
+  "stats": [
+    { "label": "服务家庭", "value": "1000+", "suffix": "户" },
+    { "label": "完工案例", "value": "100+", "suffix": "套" },
+    { "label": "工厂面积", "value": "10000", "suffix": "㎡" },
+    { "label": "客户好评", "value": "99", "suffix": "%" }
+  ]
+}

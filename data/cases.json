@@ -1,0 +1,118 @@
+[
+  {
+    "id": "case-001",
+    "title": "绿城·百合花园 140㎡",
+    "location": "绿城·百合花园",
+    "area": 140,
+    "style": "现代简约",
+    "spaceType": "全屋",
+    "beforeImages": [],
+    "afterImages": ["/images/cases/case-001-after-1.jpg"],
+    "testimonial": {
+      "clientName": "王女士",
+      "content": "木饰面质感非常好，一门到顶的设计很显档次，安装师傅手艺精湛，收边处理得很到位，非常满意！",
+      "date": "2025-12-15"
+    },
+    "tags": ["木饰面", "一门到顶", "现代简约", "卧室"],
+    "completionDate": "2025-12-01",
+    "budgetRange": "15-20万",
+    "isFeatured": true
+  },
+  {
+    "id": "case-002",
+    "title": "万科·翡翠书院 160㎡",
+    "location": "万科·翡翠书院",
+    "area": 160,
+    "style": "极简",
+    "spaceType": "全屋",
+    "beforeImages": ["/images/cases/case-002-before-1.jpg"],
+    "afterImages": ["/images/cases/case-002-after-1.jpg"],
+    "videoUrl": "/videos/testimonials/case-002.mp4",
+    "testimonial": {
+      "clientName": "李先生",
+      "content": "比预期快了10天完工，工厂直营确实效率高。最重要的是报价透明，没有后期增项，这点非常难得。",
+      "date": "2025-11-20"
+    },
+    "tags": ["克诺斯邦", "极简", "一门到顶", "万科"],
+    "completionDate": "2025-11-10",
+    "budgetRange": "20-30万",
+    "isFeatured": true
+  },
+  {
+    "id": "case-003",
+    "title": "保利·华府 130㎡",
+    "location": "保利·华府",
+    "area": 130,
+    "style": "奶油风",
+    "spaceType": "客厅+卧室",
+    "beforeImages": ["/images/cases/case-003-before-1.jpg"],
+    "afterImages": ["/images/cases/case-003-after-1.jpg", "/images/cases/case-003-after-2.jpg"],
+    "testimonial": {
+      "clientName": "张女士",
+      "content": "细节到位，柜子的收边处理得很好，没有毛刺。安装师傅很专业，现场保护也做得很好，完工后打扫得很干净。",
+      "date": "2025-10-08"
+    },
+    "tags": ["奶油风", "圆弧工艺", "pet门板", "保利"],
+    "completionDate": "2025-09-25",
+    "budgetRange": "15-20万",
+    "isFeatured": true
+  },
+  {
+    "id": "case-004",
+    "title": "恒大·帝景 120㎡",
+    "location": "恒大·帝景",
+    "area": 120,
+    "style": "现代简约",
+    "spaceType": "厨房+衣柜",
+    "beforeImages": ["/images/cases/case-004-before-1.jpg"],
+    "afterImages": ["/images/cases/case-004-after-1.jpg"],
+    "testimonial": {
+      "clientName": "刘先生",
+      "content": "厨房定制很满意，收纳设计合理，调料拉篮、碗碟抽屉都很实用。价格也比大品牌实惠很多。",
+      "date": "2025-08-15"
+    },
+    "tags": ["厨房定制", "收纳设计", "现代简约", "恒大"],
+    "completionDate": "2025-08-01",
+    "budgetRange": "10-15万",
+    "isFeatured": false
+  },
+  {
+    "id": "case-005",
+    "title": "中海·国际社区 150㎡",
+    "location": "中海·国际社区",
+    "area": 150,
+    "style": "新中式",
+    "spaceType": "全屋",
+    "beforeImages": ["/images/cases/case-005-before-1.jpg"],
+    "afterImages": ["/images/cases/case-005-after-1.jpg"],
+    "testimonial": {
+      "clientName": "赵女士",
+      "content": "新中式风格很难把握，但设计师理解得很到位，既保持了中式韵味，又不显老气。爸妈都很满意！",
+      "date": "2025-07-20"
+    },
+    "tags": ["新中式", "实木贴皮", "格栅", "中海"],
+    "completionDate": "2025-07-10",
+    "budgetRange": "20-30万",
+    "isFeatured": false
+  },
+  {
+    "id": "case-006",
+    "title": "华润·橡树湾 138㎡",
+    "location": "华润·橡树湾",
+    "area": 138,
+    "style": "法式",
+    "spaceType": "卧室+衣帽间",
+    "beforeImages": ["/images/cases/case-006-before-1.jpg"],
+    "afterImages": ["/images/cases/case-006-after-1.jpg"],
+    "videoUrl": "/videos/testimonials/case-006.mp4",
+    "testimonial": {
+      "clientName": "孙女士",
+      "content": "衣帽间是我梦想中的样子，法式线条优雅精致，储物空间也很充足。参观工厂后再下单，心里很踏实。",
+      "date": "2025-06-25"
+    },
+    "tags": ["法式", "衣帽间", "线条", "华润"],
+    "completionDate": "2025-06-15",
+    "budgetRange": "15-20万",
+    "isFeatured": false
+  }
+]
